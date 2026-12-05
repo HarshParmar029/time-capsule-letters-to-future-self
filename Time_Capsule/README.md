@@ -76,7 +76,7 @@ Time_Capsule/
 ## 🚀 Installation and Run
 
 ```bash
-git clone https://github.com/<your-username>/time-capsule-letters-to-future-self.git
+git clone https://github.com/HarshParmar029/time-capsule-letters-to-future-self.git
 cd time-capsule-letters-to-future-self
 ```
 
